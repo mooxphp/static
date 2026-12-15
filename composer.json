@@ -19,8 +19,8 @@
     ],
     "require": {
         "astrotomic/laravel-translatable": "^11.16",
-        "moox/core": "5.3.2",
-        "moox/localization": "5.3.2"
+        "moox/core": "5.3.3",
+        "moox/localization": "5.3.3"
     },
     "autoload": {
         "psr-4": {
@@ -68,7 +68,7 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require-dev": {
-        "moox/devtools": "5.3.2",
+        "moox/devtools": "5.3.3",
         "pestphp/pest": "^4.7",
         "pestphp/pest-plugin-livewire": "^4.0"
     },
